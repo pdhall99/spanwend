@@ -8,7 +8,8 @@
 
 Convert between sequence tags and spans, with validation and repair for BIO, BILOU, IOB1, and related schemes.
 
-spanwend preserves span boundaries and labels across conversions, detects when a target scheme cannot represent them faithfully, and makes repair of malformed tag sequences explicit rather than automatic.
+spanwend is a Python library that preserves span boundaries and labels across conversions, detects when a target scheme cannot represent them faithfully, and makes repair of malformed tag sequences explicit rather than automatic.
+The library is pure Python with no runtime dependencies.
 
 ## Table of contents
 
